@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tienda Mexicana Mí Lupita, Conway SC</title>
+<meta name="description" content="Mexican grocery store at 1701 Highway 544 in Conway, South Carolina. Open every day.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#d4006e">
+<link rel="icon" href="images/cartas/chile.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Asap+Condensed:wght@700;800&family=Asap:wght@400;500;600;700&family=Sansita+Swashed:wght@700;800;900&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#tienda" data-t="skip">Skip to the store</a>
+
+<header id="nav">
+  <a class="marca" href="#inicio" lang="es">Mí Lupita</a>
+  <nav>
+    <a href="#loteria" data-t="navGame">Lotería</a>
+    <a href="#tienda" data-t="navStore">The store</a>
+    <a href="#visita" data-t="navVisit">Visit</a>
+  </nav>
+  <div class="idioma" role="group" data-t-label="langs" aria-label="Language">
+    <button type="button" data-lang="en" lang="en" aria-pressed="true"><span class="largo">English</span><span class="corto" aria-hidden="true">EN</span></button>
+    <button type="button" data-lang="es" lang="es" aria-pressed="false"><span class="largo">Español</span><span class="corto" aria-hidden="true">ES</span></button>
+  </div>
+</header>
+
+<main>
+  <section id="inicio">
+    <div class="cuerda" data-n="8.5" data-sag="54" aria-hidden="true"></div>
+    <h1 lang="es"><span class="tipo">Tienda mexicana</span><span class="letrero">Mí Lupita</span></h1>
+    <div class="bienvenida">
+      <p class="linea" data-t="heroLine">A little piece of Mexico on Highway 544 in Conway.</p>
+      <p class="botones"><a class="boton" data-dir data-t="directions">Get directions</a><a class="boton claro" data-tel><span data-t="call">Call</span> <span data-phone></span></a></p>
+      <p class="abierto" id="abierto"></p>
+    </div>
+    <a class="mano" id="mano" href="#loteria" data-t-label="gameTitle" aria-label="Play a round of lotería"></a>
+  </section>
+
+  <section id="loteria">
+    <div class="intro">
+      <h2 data-t="gameTitle">Play a round of lotería</h2>
+      <p data-t="gameHow"></p>
+    </div>
+    <div class="griton">
+      <p class="grito" data-t="caller"></p>
+      <div class="mazo" id="mazo"></div>
+      <p class="dicho" id="dicho"></p>
+      <button class="boton" type="button" id="saca"></button>
+      <p class="aviso" id="aviso" role="status"></p>
+    </div>
+    <div class="tabla" id="tabla" role="group"></div>
+  </section>
+
+  <section id="tienda">
+    <div class="cuerda" data-n="10" data-sag="70" aria-hidden="true"></div>
+    <h2 data-t="storeTitle">What home tastes like</h2>
+    <div class="calle" id="calle"></div>
+    <div class="banqueta"><p><span data-t="ask"></span> <a data-tel data-phone></a></p></div>
+  </section>
+
+  <section id="visita">
+    <h2 data-t="visitTitle">Come on in, you’re home</h2>
+    <div class="mosaico"><div class="mapa" id="mapa"><iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe><p data-t="mapOff"></p></div></div>
+    <div class="datos">
+      <address><a data-dir><span data-address="0"></span><br><span data-address="1"></span></a><br><a data-tel data-phone></a></address>
+      <div class="horario"><h3 data-t="hours">Hours</h3><dl id="horario"></dl></div>
+      <p class="google"><span id="google"></span><br><a data-reviews data-t="readReviews"></a></p>
+      <p class="botones"><a class="boton" data-dir data-t="directions"></a><a class="boton claro" href="https://www.facebook.com/p/Tienda-Mexicana-Mi-Lupita-100063524712399/" target="_blank" rel="noopener">Facebook</a></p>
+    </div>
+  </section>
+</main>
+<footer><p data-t="foot"></p></footer>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
