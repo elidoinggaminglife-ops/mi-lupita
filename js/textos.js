@@ -11,7 +11,7 @@ export const TEXTOS = {
     openUntil: 'Open now until {t}', opensAt: 'Closed now. Opens today at {t}', opensNext: 'Closed now. Opens {d} at {t}',
     gameTitle: 'Play a round of lotería',
     gameHow: 'Draw a card. If it’s on your board, tap it to drop a bean. Four in a line wins.',
-    caller: 'Here it comes, running…', draw: 'Draw a card', next: 'Draw the next card', again: 'Play again',
+    caller: 'And here comes…', draw: 'Draw a card', next: 'Draw the next card', again: 'Play again',
     ready: 'The deck is shuffled.', notYet: '{c} hasn’t been called yet.', marked: '{c} is on your board. Bean down!',
     find: 'Find it on your board.', win: '¡Lotería! You got four in a line.', all: 'Every card is out. Drop your last beans.', board: 'Your lotería board', bean: 'marked',
     storeTitle: 'What home tastes like',
@@ -22,6 +22,7 @@ export const TEXTOS = {
     weekdays: 'Monday to Friday', weekend: 'Saturday and Sunday', closed: 'Closed', to: 'to',
     reviews: '{s} stars on Google from {n} reviews', readReviews: 'Read them on Google',
     mapTitle: 'Map to Tienda Mexicana Mí Lupita', mapOff: 'The live Google map shows here on the store’s own website.',
+    bye: 'Come back soon',
     foot: 'Tienda Mexicana Mí Lupita in Conway, South Carolina',
   },
   es: {
@@ -46,6 +47,7 @@ export const TEXTOS = {
     weekdays: 'Lunes a viernes', weekend: 'Sábado y domingo', closed: 'Cerrado', to: 'a',
     reviews: '{s} estrellas en Google con {n} reseñas', readReviews: 'Léelas en Google',
     mapTitle: 'Mapa a la Tienda Mexicana Mí Lupita', mapOff: 'El mapa de Google aparece aquí en la página de la tienda.',
+    bye: 'Vuelve pronto',
     foot: 'Tienda Mexicana Mí Lupita en Conway, Carolina del Sur',
   },
 };

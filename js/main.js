@@ -72,7 +72,7 @@ addEventListener('securitypolicyviolation', (e) => { if (/google/.test(e.blocked
 // ---------- cards ----------
 const cara = (c) => `<span class="num" aria-hidden="true">${c.n}</span><span class="cuadro" style="--a:${c.bg[0]};--b:${c.bg[1]}"><img src="images/cartas/${c.id}.svg" alt="" width="400" height="400" draggable="false"></span><span class="nombre" lang="es">${c.es}</span>`;
 $('#mano').innerHTML = ['concha', 'elote', 'pinata', 'chile', 'jarrito'].map((k, i) => `<span class="carta" style="--i:${i - 2}">${cara(byId[k])}</span>`).join('');
-$('#calle').innerHTML = CASAS.map((c, i) => `<article class="casa c${i}"><h3 data-t="${c.t}"></h3><ul>${c.items.map((k) => `<li><img src="images/cartas/${k}.svg" alt="" width="400" height="400" loading="lazy"><span data-name="${k}"></span></li>`).join('')}</ul></article>`).join('');
+$('#calle').innerHTML = CASAS.map((c, i) => `<article class="casa c${i}"><i class="techo" aria-hidden="true"></i><h3 data-t="${c.t}"></h3><div class="ventana"><i class="toldo" aria-hidden="true"></i><ul>${c.items.map((k) => `<li><img src="images/cartas/${k}.svg" alt="" width="400" height="400" loading="lazy"><span data-name="${k}"></span></li>`).join('')}</ul></div></article>`).join('') + '<i class="maceta m1" aria-hidden="true"></i><i class="maceta m2" aria-hidden="true"></i>';
 
 // ---------- lotería ----------
 const mix = (a) => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -118,6 +118,8 @@ function paintGame() {
   $('#aviso').textContent = fill(T[m], { c: k ? byId[k].es : '' });
 }
 $('#saca').addEventListener('click', draw);
+// Turn over the first card once the deck is in view, so the table never sits empty.
+new IntersectionObserver((es, o) => { if (es.some((e) => e.isIntersecting)) { o.disconnect(); setTimeout(() => { if (!G.out.length) draw(); }, calm.matches ? 0 : 450); } }, { threshold: 0.6 }).observe($('#mazo'));
 $('#tabla').addEventListener('click', (e) => { const b = e.target.closest('.carta'); if (b) tap(b); });
 
 // Cut-paper confetti when someone wins.
